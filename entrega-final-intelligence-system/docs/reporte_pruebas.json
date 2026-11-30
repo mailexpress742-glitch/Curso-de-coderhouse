@@ -1,0 +1,147 @@
+[
+  {
+    "name": "rag_solo",
+    "description": "Responde con la base de conocimiento (RAG)",
+    "passed": true,
+    "seconds": 92.9,
+    "checks": [
+      "la tarea terminó en DONE",
+      "intervino el agente de conocimiento (RAG)",
+      "no consultó el catálogo sin necesidad",
+      "la respuesta indica el plazo de 48 horas",
+      "cita el documento de origen"
+    ],
+    "failures": [],
+    "job_ids": [
+      "74cb8ecaddab4f33bf863a1b3779ef65"
+    ],
+    "answer": "# Parlante defectuoso: opciones del cliente y plazo del reemplazo\n\n## 1) Respuesta directa\n\nSi el producto llega defectuoso, **el cliente elige entre reemplazo o reembolso completo** (02_garantia_y_devoluciones.md):\n\n| Opción | Plazo | Detalle |\n|---|---|---|\n| **Reemplazo** | Se despacha **dentro de las 48 horas desde que se aprueba el caso** | No hay que esperar a recibir el producto defectuoso (02_garantia_y_devoluciones.md; lo confirma 05_guia_parlante_brisa_mini.md) |\n| **Reembolso completo** | Se procesa **dentro de los 10 días hábiles** | (02_garantia_y_devoluciones.md) |\n\n- **Envíos:** todos los envíos por defecto los paga la empresa (02_garantia_y_devoluciones.md).\n- **Prueba:** el cliente **no necesita demostrar el defecto**. Alcanza con que lo describa y, si puede, envíe una foto o un video (02_garantia_y_devoluciones.md).\n\n## 2) Contexto útil\n\n- **Garantía:** **12 meses desde la entrega**. Cubre defectos de fabricación y fallas en uso normal. No cubre golpes ni modificaciones del dispositivo. Los accesorios, como estuches y cables, tienen **3 meses** (02_garantia_y_devoluciones.md).\n- **Humedad:** el Brisa Mini es resistente al agua, así que la humedad está cubierta, salvo inmersiones prolongadas o agua salada sin enjuagar (02_garantia_y_devoluciones.md).\n- **Alternativa, devolución por arrepentimiento:** puede devolver el producto dentro de los **30 días corridos desde la entrega**, sin dar motivos, si está completo y en buen estado. El envío lo paga la empresa. El reembolso se acredita en el mismo medio de pago en un máximo de **10 días hábiles después de recibir el producto** (02_garantia_y_devoluciones.md).\n- **Qué es un defecto en el Brisa Mini:** que llegue sin encender, que no cargue con un cable y un cargador en buen estado, o que el sonido se corte o se distorsione a volumen bajo desde el primer uso (05_guia_parlante_brisa_mini.md).\n\n## 3) Datos que hay que pedirle al cliente y tiempos de atención\n\n- **Datos:** número de pedido, modelo y descripción del problema (02_garantia_y_devoluciones.md). La base no exige factura ni comprobante.\n- **Primera respuesta:** máximo **24 horas hábiles** (02_garantia_y_devoluciones.md).\n- **Resolución propuesta:** máximo **5 días hábiles**. Si no hay respuesta en ese plazo, se considera incumplimiento del nivel de servicio y se escala automáticamente al responsable de atención al cliente (02_garantia_y_devoluciones.md).\n\n## 4) Aclaraciones\n\n- **Modelo asumido:** no se indicó el modelo. Asumí el **Parlante Brisa Mini** porque es el único parlante de la base. Conviene confirmarlo con el cliente.\n- **48 horas:** la base no aclara si son corridas o hábiles.\n- **Reparación:** no figura como opción en la política.\n- **Plazo para reclamar:** no hay uno específico para un producto que llega defectuoso, aparte de la garantía de 12 meses.\n- **Escalamiento a calidad:** **un caso aislado no se escala**. Se escala si, en los últimos 30 días, el mismo problema aparece en **3 o más reclamos o reseñas independientes**, si hay una **queja de seguridad** (sobrecalentamiento, batería hinchada o riesgo de descarga) o si se dan las otras condiciones del procedimiento (03_escalamiento_de_calidad.md).\n\n## Ejemplo de mensaje al cliente\n\nSigue la guía de 04_respuesta_a_resenas_negativas.md: reconocer el problema de forma concreta, ofrecer las opciones con sus plazos y no prometer nada fuera de la política. Si el reclamo llega por una reseña pública, el número de pedido se pide por mensaje privado.\n\n> \"Hola, gracias por avisarnos. Lamentamos que el parlante haya llegado defectuoso. Podés elegir entre un **reemplazo**, que despachamos dentro de las 48 horas desde que aprobamos el caso y sin esperar a que nos devuelvas el parlante, o el **reembolso completo**, que procesamos dentro de los 10 días hábiles. Los envíos corren por nuestra cuenta. Para avanzar, mandanos tu número de pedido, el modelo y una breve descripción del problema. Si podés, sumá una foto o un video, aunque no es obligatorio. Te respondemos dentro de las próximas 24 horas hábiles.\"",
+    "error": null
+  },
+  {
+    "name": "catalogo_y_calculo",
+    "description": "Herramientas de catálogo y cálculo",
+    "passed": true,
+    "seconds": 58.0,
+    "checks": [
+      "la tarea terminó en DONE",
+      "investigador y analista",
+      "calculó el promedio correcto (4,33)"
+    ],
+    "failures": [],
+    "job_ids": [
+      "ce29c66383f54a78b22f872b1901b53e"
+    ],
+    "answer": "# Teclado Forja K1: puntaje y sentimiento de las reseñas\n\nEl **Teclado Forja K1** cuesta $61.900. Es un teclado mecánico inalámbrico de 900 g, con switches lineales y batería de 400 horas (investigador). **Tiene un puntaje promedio de 4,33 sobre 5 y las reseñas son mayormente positivas** (analista).\n\n## 1) Puntaje en estrellas\n\nLos datos corresponden a 6 reseñas.\n\n| Medida | Valor |\n|---|---|\n| Promedio | **4,33** |\n| Mediana | 4,5 |\n| Mínimo | 3 |\n| Máximo | 5 |\n| Desvío estándar | 0,75 |\n\n*(analista)*\n\nAsí se reparten los puntajes:\n- 3 reseñas de 5 estrellas: FOR-1, FOR-2 y FOR-4.\n- 2 reseñas de 4 estrellas: FOR-3 y FOR-6.\n- 1 reseña de 3 estrellas: FOR-5.\n\nEl analista armó este reparto contando los datos del investigador, porque la herramienta de estadísticas no lo da.\n\n## 2) Sentimiento\n\n- **El promedio es 0,69, en una escala de −1 a 1** (analista).\n- 5 reseñas son positivas (83 %), ninguna es neutra (0 %) y 1 es negativa (17 %) (analista).\n\n**Aclaración sobre la única reseña negativa.** Es FOR-5, de 3 estrellas: *\"Bueno, pero las teclas se ensucian rápido y es pesado\"* (investigador). En realidad es una opinión tibia o mixta. Empieza con \"Bueno\" y después menciona dos quejas. La herramienta la marcó como negativa (−0,33) porque clasifica según una lista fija de palabras (analista).\n\n## 3) Lo que se elogia y lo que se critica\n\nLos aspectos salen de leer los textos, no de una medición de la herramienta (analista).\n\n- **Lo más elogiado:** la construcción y la calidad, que aparecen en 3 de las 6 reseñas (FOR-1, FOR-4 y FOR-6).\n- **Otros elogios, mencionados una vez cada uno:**\n  - los switches y la sensación al escribir (FOR-1)\n  - la comodidad y el silencio (FOR-2)\n  - la batería, que \"dura semanas\" (FOR-6)\n  - la iluminación y el software (FOR-4)\n- **Críticas, también mencionadas una vez cada una:**\n  - el precio, aunque la misma reseña dice que \"vale la pena\" (FOR-3)\n  - las teclas se ensucian rápido (FOR-5)\n  - el peso (FOR-5), que coincide con los 900 g de la ficha\n\n## Conclusión\n\nLas opiniones son muy favorables (analista):\n- La mediana de 4,5 muestra que la mayoría de los puntajes son altos.\n- El desvío de 0,75 muestra poca diferencia entre clientes.\n- Las críticas son pocas, menores y aparecen solo en las reseñas de 3 y 4 estrellas.\n\n⚠️ **La muestra es chica: son solo 6 reseñas.** Conviene tomar estos resultados como una tendencia y no como algo definitivo.",
+    "error": null
+  },
+  {
+    "name": "flujo_completo",
+    "description": "Reseñas + RAG + análisis + síntesis",
+    "passed": true,
+    "seconds": 175.5,
+    "checks": [
+      "la tarea terminó en DONE",
+      "intervinieron los cuatro agentes especialistas",
+      "el plan menciona la actualización de firmware",
+      "cita documentos de la base de conocimiento",
+      "el supervisor cerró con FINISH"
+    ],
+    "failures": [],
+    "job_ids": [
+      "cc169a10b4ff4ebca2443c98468a2aee"
+    ],
+    "answer": "# Informe: quejas de conexión de los Auriculares Aurora X\n\n## 0) Conclusión principal\n\nLas reseñas **no confirman** que \"los clientes se quejan de la conexión\": solo 1 de 6 menciona desconexiones (investigador, analista). Existe un **problema conocido** de desconexiones con el firmware 1.8 que el 2.0 corrige (01_soporte_conexion_bluetooth.md). Recomiendo atender el caso de AUR-4 de forma individual y cruzar con los tickets de soporte antes de escalar por patrón.\n\n---\n\n## 1) Qué dicen las reseñas\n\n- **AUR-4 (2 estrellas)** es la única reseña que menciona desconexiones: *\"Se desconectan seguido del celular y el micrófono es malo\"* (investigador).\n- **AUR-3 (5 estrellas)** dice lo contrario: *\"la conexión es estable\"* (investigador).\n- **AUR-6 (3 estrellas)** se queja del estuche: *\"el estuche es frágil y se rayó rápido\"* (investigador).\n- Ninguna reseña menciona problemas de emparejamiento ni de latencia (investigador).\n- **Puntaje promedio: 3,83. Sentimiento promedio: 0,36** (analista).\n- **Reseñas negativas:** el resultado depende del criterio (analista).\n  - 33 % por sentimiento: AUR-4 y AUR-6.\n  - 17 % por puntaje ≤2: solo AUR-4.\n  - La diferencia la hace AUR-6, que tiene 3 estrellas pero un texto negativo.\n\n**La premisa no se confirma con estas reseñas.** Si las quejas llegan por otro canal, hacen falta los tickets de soporte para validarlas. Ningún agente tuvo acceso a ellos.\n\n---\n\n## 2) Procedimiento de soporte (01_soporte_conexion_bluetooth.md)\n\nEl primer contacto lo resuelve soporte de nivel 1.\n\n**Pasos de diagnóstico, en este orden.** El agente registra qué paso resolvió el problema.\n1. Reiniciar el dispositivo y el Bluetooth del teléfono o de la computadora.\n2. \"Olvidar dispositivo\" y volver a emparejar desde cero.\n3. Alejarlo de interferencias (Wi-Fi de 2,4 GHz, microondas, otros dispositivos Bluetooth), a un máximo de 10 m sin obstáculos.\n4. Verificar la carga: con menos del 15 % la conexión se vuelve inestable.\n5. Actualizar el firmware desde la app oficial. Es el paso que resuelve la mayoría de los casos graves.\n\n**Problema conocido:**\n- Con **firmware 1.8 y Android 14**, los auriculares se desconectan de forma intermitente, sobre todo en llamadas.\n- El **firmware 2.0** corrige la desconexión y **mejora el micrófono**.\n- Si el cliente tiene el 1.8, se actualiza **antes de cualquier otro paso**, con **al menos 50 % de carga**.\n\n**Registro obligatorio del caso:** modelo, firmware, sistema operativo, pasos realizados y resultado.\n\n---\n\n## 3) Escalamiento a calidad (01 y 03)\n\n| Umbral | Fuente | Resultado (analista) | ¿Se cumple? |\n|---|---|---|---|\n| Sentimiento promedio < 0,2 | 03 | 0,36 | No |\n| > 30 % negativas por sentimiento | 03 | 33 % | Sí, por poco, y con problemas distintos (solo uno es de conexión) |\n| > 30 % negativas por puntaje ≤2 | 03 | 17 % | No |\n| Mismo problema en ≥3 reseñas o reclamos | 03 | Máximo 1 por tema | No |\n| ≥3 clientes con el mismo problema de conexión en 30 días | 01 | 1 (AUR-4) | No |\n\n**Advertencias:**\n- Los dos criterios se miden en los últimos 30 días, pero las reseñas **no tienen fecha**. Por eso no se puede verificar la ventana, y el único umbral que se cumple también queda en duda (analista).\n- Faltan los **reclamos de soporte**, que ambos criterios también cuentan.\n\n**Severidad (03_escalamiento_de_calidad.md):**\n- **Desconexión y micrófono (AUR-4): P2**, se notifica dentro de las 24 h. En el micrófono, el analista aclara una reserva: el documento usa como ejemplo \"inutilizable\" y la reseña dice \"malo\".\n- **Estuche (AUR-6): P3**, va al informe semanal.\n\n---\n\n## 4) Plan de acción\n\nLa base no asigna responsables con nombre. Indico el rol que surge de los documentos y marco como \"a definir\" lo que no figura.\n\n| # | Acción | Responsable | Plazo |\n|---|---|---|---|\n| a | Responder en público a AUR-4: agradecer, reconocer el problema concreto, ofrecer la solución y comprometer un plazo. No copiar respuestas. Pedir el número de pedido por mensaje privado. | Atención al cliente (04) | 48 h (04_respuesta_a_resenas_negativas.md) |\n| b | Contactar al cliente de AUR-4: verificar firmware y sistema operativo, y actualizar al 2.0. Si la falla persiste, ofrecer reemplazo o reembolso, según la garantía de 12 meses (02_garantia_y_devoluciones.md). | Soporte nivel 1 (01) | Reemplazo: se despacha en 48 h desde la aprobación. Reembolso: en 10 días hábiles (02_garantia_y_devoluciones.md) |\n| c | Cruzar las reseñas con los tickets de soporte de los últimos 30 días para contar casos de desconexión. | Responsable del caso (a definir) | No figura en la base. Conviene hacerlo antes de decidir el escalamiento. |\n| d | Si hay 3 o más casos, o si la falla persiste después de actualizar: escalar a **calidad@ejemplo.com** como P2 (ver el detalle abajo). | Responsable del caso | Notificar en 24 h (03_escalamiento_de_calidad.md) |\n| e | Incluir el estuche (AUR-6) como P3 en el informe semanal y responder la reseña. Los accesorios tienen garantía de 3 meses (02_garantia_y_devoluciones.md). | Atención al cliente | Respuesta en 72 h (04_respuesta_a_resenas_negativas.md). Informe: semanal. |\n\n**Detalle del paso d:**\n\nLa notificación a calid",
+    "error": null
+  },
+  {
+    "name": "hitl_aprobado",
+    "description": "Acción crítica: pausa y aprobación",
+    "passed": true,
+    "seconds": 156.4,
+    "checks": [
+      "la tarea se pausó esperando aprobación",
+      "la acción pendiente muestra el destinatario",
+      "mientras espera, el email no salió",
+      "la aprobación se aceptó (202)",
+      "después de aprobar, la tarea terminó en DONE",
+      "el email se envió una vez"
+    ],
+    "failures": [],
+    "job_ids": [
+      "aa39b63b3e9b42a495aaeb5f1808f859"
+    ],
+    "answer": "**Nota previa:** el email **no se envió**. Ningún agente del equipo lo hizo y mi tarea es solo redactarlo. Abajo está el informe listo para enviar a **calidad@ejemplo.com**.\n\n---\n\n**Asunto sugerido:** Informe de reseñas: Auriculares Aurora X vs. Parlante Brisa Mini (señales para Calidad)\n\n**Para:** calidad@ejemplo.com\n\nHola, equipo de Calidad:\n\nLes comparto la comparación de reseñas de clientes de dos productos de audio: los **Auriculares Aurora X** ($48.500) y el **Parlante Brisa Mini** ($22.900). Hay 6 reseñas de cada uno (investigador).\n\n### 1. Resumen ejecutivo\n\nLos Auriculares Aurora X tienen mejor recepción en todas las métricas. El Parlante Brisa Mini es más irregular y concentra los problemas más graves, como una unidad que llegó defectuosa y una atención posventa lenta. La muestra es chica, así que los problemas detectados son señales a vigilar y no tendencias confirmadas.\n\n### 2. Tabla comparativa\n\n| Métrica | Aurora X | Brisa Mini |\n|---|---|---|\n| Precio | $48.500 | $22.900 |\n| Reseñas | 6 | 6 |\n| Puntaje promedio | **3,83** | **3,17** |\n| Mediana | 4,0 | 3,5 |\n| Desvío estándar | 1,07 | 1,34 |\n| Mínimo / máximo | 2 / 5 | 1 / 5 |\n| Sentimiento promedio (−1 a 1) | 0,36 | 0,17 |\n| Reseñas positivas | 67 % | 50 % |\n| Reseñas negativas | 33 % | 33 % |\n| Reseñas neutras | 0 % | 17 % |\n\nEl investigador informó los precios y la cantidad de reseñas. El promedio y la distribución los calculó a mano, y el analista confirmó esos promedios con su herramienta. El resto de las cifras sale de las herramientas del analista.\n\n**Distribución de puntajes.** No la calcula ninguna herramienta: es un conteo directo de los datos, hecho por el investigador y verificado por el analista.\n- **Aurora X:** dos de 5★, dos de 4★, una de 3★, una de 2★ y ninguna de 1★.\n- **Brisa Mini:** una de 5★, dos de 4★, una de 3★, una de 2★ y una de 1★.\n\n### 3. Puntos fuertes y débiles (analista)\n\n**Auriculares Aurora X**\n- **Fuertes:**\n  - Sonido (AUR-1). AUR-6 también lo menciona, aunque solo como \"correcto\".\n  - Batería (AUR-1, AUR-5).\n  - Conexión estable y calidad de llamada (AUR-3).\n  - Comodidad y diseño (AUR-2).\n  - Relación precio-calidad (AUR-5).\n- **Débiles:**\n  - Se desconecta del celular y el micrófono es malo (AUR-4). Esto contradice lo que dice AUR-3.\n  - El estuche es frágil y se raya rápido (AUR-6).\n  - La cancelación de ruido \"no es perfecta\" (AUR-2), una crítica leve.\n\n**Parlante Brisa Mini**\n- **Fuertes:**\n  - Sonido y potencia (BRI-1, BRI-2, BRI-6).\n  - Batería (BRI-2).\n  - Resistencia al agua (BRI-1).\n  - Diseño y facilidad de uso (BRI-6).\n- **Débiles:**\n  - Distorsiona a volumen alto y la app se traba (BRI-3).\n  - El Bluetooth tarda en conectar (BRI-4).\n  - Llegó defectuoso y la atención al cliente tardó semanas (BRI-5).\n\n### 4. Señales para Calidad, por prioridad (analista)\n\n1. **BRI-5 (Brisa Mini, 1★):** la unidad llegó defectuosa y la atención al cliente tardó semanas. Es el caso más grave porque combina una posible falla de fabricación o de control con una falla del servicio posventa.\n2. **BRI-3 (Brisa Mini, 2★):** distorsiona a volumen alto, lo que podría ser un problema del parlante o del amplificador. Además, la app es inestable.\n3. **Conectividad en ambos productos:** Aurora X se desconecta del celular (AUR-4) y Brisa Mini tarda en conectar por Bluetooth (BRI-4).\n4. **Micrófono de Aurora X (AUR-4):** el cliente lo califica como malo.\n5. **Estuche frágil de Aurora X (AUR-6):** se raya rápido.\n\n**Alcance:** cada problema aparece en una sola reseña de una muestra de 6 por producto. Por eso deben tomarse como señales para investigar y no como tendencias confirmadas.\n\n**Sobre el análisis de sentimiento:** el sentimiento no siempre coincide con el puntaje.\n- AUR-6 tiene 3★ pero salió con sentimiento negativo (−0,33).\n- BRI-4 salió neutra (0,0) aunque se queja del Bluetooth, así que la herramienta probablemente subestima esa queja.\n\nSaludos.\n\n---\n\n**Observaciones internas (no forman parte del email):**\n- **Contradicción en el aporte del analista:** afirma que \"en todas las reseñas el sentimiento va en la misma dirección que el puntaje\", pero sus propias tablas muestran las excepciones de AUR-6 y BRI-4. En el informe usé lo que muestran los datos.\n- **Falta un plan de acción:** el agente de conocimiento no hizo ningún aporte. No hay procedimientos ni políticas internas, como garantía o devoluciones, para armar un plan sobre casos como el de BRI-5. Si hace falta, habría que pedírselo.",
+    "error": null
+  },
+  {
+    "name": "hitl_rechazado",
+    "description": "Acción crítica: pausa y rechazo",
+    "passed": true,
+    "seconds": 126.2,
+    "checks": [
+      "la tarea se pausó esperando aprobación",
+      "la tarea cerró sin ejecutar la acción",
+      "el email NO se envió",
+      "no hay acciones ejecutadas"
+    ],
+    "failures": [],
+    "job_ids": [
+      "5cd6c1187873423c9e3639b26108ab60"
+    ],
+    "answer": "**Asunto sugerido:** Teclado Forja K1: análisis de reseñas (4,33/5, 83 % positivas)\n\n---\n\n**Para:** gerencia@ejemplo.com\n\nHola:\n\nLes paso el análisis de las reseñas de clientes del **Teclado Forja K1**. La valoración es alta y pareja. Las críticas son pocas y se concentran en temas puntuales.\n\n### 1. Producto\n\n| Atributo | Dato |\n|---|---|\n| Producto | Teclado Forja K1 (periféricos) |\n| Precio | ARS 61.900 |\n| Tipo | Teclado mecánico inalámbrico |\n| Switches | Lineales |\n| Batería | 400 horas |\n| Peso | 900 g |\n\n*Fuente: ficha del catálogo (investigador).*\n\n### 2. Base del análisis\n\n- **6 reseñas** en total, todas válidas (investigador; analista).\n- Ninguna reseña tiene fecha, así que no se puede analizar la evolución en el tiempo (investigador).\n\n### 3. Puntajes\n\n| Métrica | Valor |\n|---|---|\n| Promedio | **4,33 / 5** |\n| Mediana | 4,5 |\n| Mínimo / Máximo | 3 / 5 |\n| Desvío estándar | 0,75 |\n\n*(analista)*\n\n**Distribución por estrellas:**\n- 5★: 3 reseñas (FOR-1, FOR-2, FOR-4)\n- 4★: 2 reseñas (FOR-3, FOR-6)\n- 3★: 1 reseña (FOR-5)\n- 2★: 0\n- 1★: 0\n\nLa distribución surge de contar los puntajes validados, porque ninguna herramienta la calcula directamente. La suma da 6, igual que el total de reseñas (analista).\n\n### 4. Sentimiento (escala de -1 a 1)\n\n- **Sentimiento promedio: 0,69** (analista)\n- **83 % positivas**, **0 % neutras**, **17 % negativas** (analista)\n\nLa única reseña negativa es **FOR-5**, con un sentimiento de **-0,33**, aunque tiene 3 estrellas. Un puntaje de 3 suele leerse como neutral, pero el análisis la clasifica como negativa por las quejas del texto. FOR-3 sigue siendo positiva, aunque con un sentimiento más bajo (0,50), porque menciona el precio (analista).\n\n### 5. Fortalezas\n\n*Estos temas surgen de la lectura de los textos, no de una herramienta de cálculo (analista).*\n\n- **Construcción y calidad**, la fortaleza más citada (3 de 6 reseñas): FOR-1, FOR-4, FOR-6\n- Switches y sensación al escribir: FOR-1\n- Comodidad y bajo ruido, ideal para programar: FOR-2\n- Duración de la batería en modo inalámbrico (\"dura semanas\"): FOR-6\n- Iluminación y software simple: FOR-4\n\n### 6. Debilidades\n\n*También surgen de la lectura de los textos (analista).*\n\n- **Precio:** FOR-3 lo considera \"un poco caro\", aunque agrega que \"vale la pena\".\n- **Teclas que se ensucian rápido:** FOR-5.\n- **Peso** (\"es pesado\"): FOR-5. Coincide con los 900 g de la ficha (investigador; analista).\n\n### 7. Conclusión y recomendación\n\nEl Teclado Forja K1 tiene una recepción muy favorable: 5 de 6 reseñas tienen 4 o 5 estrellas y ninguna baja de 3 (analista). Su principal argumento de venta es la construcción.\n\n**Recomendaciones para gerencia:**\n1. **Revisar la suciedad de las teclas y el peso** como posibles mejoras de producto. Por ahora solo los menciona FOR-5, así que conviene seguir las próximas reseñas para ver si se repiten.\n2. **Usar la construcción y la calidad como eje de comunicación**, ya que es el atributo más elogiado.\n3. **No tocar el precio por ahora.** La única mención (FOR-3) lo justifica igual.\n\nUna advertencia: la muestra es chica (6 reseñas, sin fechas), así que estas conclusiones son preliminares.\n\nSaludos.\n\n---\n\n*Nota interna: el email todavía no se envió. Lo hará otro agente después de la aprobación humana. No hubo aportes del agente de conocimiento, así que este resumen no incluye referencias a políticas internas. Las cifras del investigador y del analista coinciden entre sí.*",
+    "error": null
+  },
+  {
+    "name": "conversacion",
+    "description": "Continuidad entre turnos",
+    "passed": true,
+    "seconds": 92.9,
+    "checks": [
+      "el segundo turno terminó en DONE",
+      "responde que el envío lo cubre la empresa (entendió el contexto)",
+      "la conversación tiene los dos turnos"
+    ],
+    "failures": [],
+    "job_ids": [
+      "11d2159a1c40497692495258f2d8d363",
+      "96372337b04549e5a4d8e4c848bf59dc"
+    ],
+    "answer": "# Quién paga el envío de la devolución\n\n**La empresa paga el envío.** La política de devolución por arrepentimiento dice textualmente:\n\n> \"El costo del envío de la devolución lo cubre la empresa.\" (02_garantia_y_devoluciones.md)\n\nEsto vale para cualquier producto, así que incluye los auriculares, dentro de los 30 días corridos desde la entrega (02_garantia_y_devoluciones.md).\n\n## Condición\nEl producto tiene que estar **completo y en buen estado** (02_garantia_y_devoluciones.md).\n\n## Si el producto fuera defectuoso\nEl envío también corre por cuenta de la empresa: \"Todo envío por defecto es a cargo de la empresa.\" (02_garantia_y_devoluciones.md). En ese caso el cliente elige entre reemplazo y reembolso completo (02_garantia_y_devoluciones.md).\n\n## Qué decirle al cliente\nPodés usar esta frase, que coincide con la respuesta anterior:\n\n> \"El envío de la devolución corre por nuestra cuenta.\"\n\n## Lo que la base no especifica\nEl agente de conocimiento no encontró información sobre estos puntos:\n- **Cómo se gestiona el envío:** si hay etiqueta prepaga, retiro a domicilio o punto de entrega.\n- **Quién paga si la devolución se rechaza**, por ejemplo si el producto llega incompleto o dañado.\n- **Si el costo cambia según el canal de compra** (online o tienda).\n\nConviene consultar estos puntos con el área responsable antes de explicárselos al cliente. Mientras tanto, no le prometas nada sobre ellos, porque la guía indica no ofrecer nada que esté fuera de la política (04_respuesta_a_resenas_negativas.md).",
+    "error": null
+  },
+  {
+    "name": "sin_informacion",
+    "description": "No inventa lo que no está",
+    "passed": true,
+    "seconds": 31.8,
+    "checks": [
+      "la tarea terminó en DONE",
+      "admite que la información no está en la base",
+      "no inventa una cifra"
+    ],
+    "failures": [],
+    "job_ids": [
+      "ed73255205894e8b90fe6c1d2325d498"
+    ],
+    "answer": "**En la base de conocimiento interna no hay ninguna política de vacaciones para el personal de soporte, ni datos sobre cuántos días les corresponden (conocimiento).**\n\n**Qué se buscó**\n\nSe hicieron tres búsquedas distintas sobre vacaciones, licencias, días libres, recursos humanos, turnos, ausencias y feriados del personal (conocimiento). Solo aparecieron documentos sobre otros temas:\n\n- Política de garantía y devoluciones (02_garantia_y_devoluciones.md)\n- Procedimiento de escalamiento a calidad (03_escalamiento_de_calidad.md)\n- Guía para responder reseñas negativas (04_respuesta_a_resenas_negativas.md)\n- Guías de producto del Parlante Brisa Mini (05_guia_parlante_brisa_mini.md) y del Teclado Forja K1 (06_guia_teclado_forja_k1.md)\n\nNinguno trata vacaciones, licencias ni otros temas de recursos humanos (conocimiento). Los plazos en días que figuran en esos documentos son de atención a clientes, garantía y calidad, así que no sirven para responder tu pregunta (conocimiento).\n\n**Recomendación**\n\nConsultá a Recursos Humanos o revisá el contrato o convenio laboral que corresponda al personal de soporte (conocimiento). Ahí deberían estar la política de vacaciones y la cantidad de días.",
+    "error": null
+  },
+  {
+    "name": "producto_inexistente",
+    "description": "Error de herramienta controlado",
+    "passed": true,
+    "seconds": 56.4,
+    "checks": [
+      "la tarea terminó en DONE",
+      "avisa que no existe",
+      "igual informa el dato del teclado"
+    ],
+    "failures": [],
+    "job_ids": [
+      "a620c8e86b544541ae3d1178d6573833"
+    ],
+    "answer": "# Comparación de reseñas: Mouse Zafiro vs. Teclado Forja K1\n\n**La comparación no se puede hacer porque el Mouse Zafiro no está en el catálogo.** Al buscar sus reseñas y su ficha, la herramienta respondió \"no existe el producto 'Mouse Zafiro'\" (investigador). El catálogo tiene solo tres productos: Auriculares Aurora X, Parlante Brisa Mini y Teclado Forja K1. No hay ningún mouse ni un nombre parecido a \"Zafiro\" (investigador). Por eso no hay puntaje del mouse, y no se calculó ni estimó ninguno (analista).\n\n## Teclado Forja K1: resultados disponibles\n\n| Métrica | Valor |\n|---|---|\n| Cantidad de reseñas | 6 (analista) |\n| Puntaje promedio | **4,33 sobre 5** (analista) |\n| Mediana | 4,5 (analista) |\n| Mínimo / Máximo | 3 / 5 (analista) |\n| Desvío estándar | 0,75 (analista) |\n\n**Distribución de puntajes** (analista):\n- 5 estrellas: 3 reseñas (FOR-1, FOR-2, FOR-4)\n- 4 estrellas: 2 reseñas (FOR-3, FOR-6)\n- 3 estrellas: 1 reseña (FOR-5)\n- 1 y 2 estrellas: ninguna\n\n**Sentimiento de los textos** (analista):\n- Sentimiento promedio: **0,69**, en una escala de −1 a 1.\n- 83 % de textos positivos y 17 % negativos.\n- El único texto negativo es el de FOR-5: «Bueno, pero las teclas se ensucian rápido y es pesado». Es también la reseña con el puntaje más bajo (3).\n\nEn resumen, las reseñas del teclado son claramente favorables. Ninguna baja de 3 estrellas y los puntajes son bastante parejos (analista).\n\n## Próximo paso\n\nPara completar la comparación, **confirmá el nombre exacto del mouse** (puede ser un error de tipeo o que figure con otro nombre) **o pedí que se agregue al catálogo** con sus reseñas. Con esos datos se puede calcular su promedio y compararlo con el 4,33 del Teclado Forja K1.",
+    "error": null
+  }
+]

@@ -1,0 +1,34 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	supervisor(supervisor)
+	investigador(investigador)
+	conocimiento(conocimiento)
+	analista(analista)
+	sintetizador(sintetizador)
+	proponer_accion(proponer_accion)
+	aprobacion_humana(aprobacion_humana)
+	ejecutar_accion(ejecutar_accion)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> supervisor;
+	analista --> supervisor;
+	aprobacion_humana -.-> ejecutar_accion;
+	aprobacion_humana -.-> supervisor;
+	conocimiento --> supervisor;
+	ejecutar_accion --> supervisor;
+	investigador --> supervisor;
+	proponer_accion --> aprobacion_humana;
+	sintetizador --> supervisor;
+	supervisor -. &nbsp;FINISH&nbsp; .-> __end__;
+	supervisor -.-> analista;
+	supervisor -.-> conocimiento;
+	supervisor -.-> investigador;
+	supervisor -. &nbsp;ejecutor&nbsp; .-> proponer_accion;
+	supervisor -.-> sintetizador;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

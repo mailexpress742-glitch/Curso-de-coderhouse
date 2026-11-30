@@ -1,0 +1,66 @@
+# Todo el sistema con una sola instrucción:
+#
+#   docker compose up --build
+#
+# Levanta Redis Stack (estado y checkpoints), Phoenix (trazas) y la API. Al arrancar, la API
+# crea el índice de Pinecone si falta y sube los documentos de knowledge/ (solo los nuevos).
+#
+#   API y documentación: http://localhost:8000/docs
+#   Trazas (Phoenix):    http://localhost:6006
+
+services:
+  redis:
+    image: redis/redis-stack-server:latest
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - redis-data:/data
+
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    ports:
+      - "6006:6006" # interfaz web y recolector HTTP de trazas
+      - "4317:4317" # recolector gRPC
+    environment:
+      PHOENIX_WORKING_DIR: /mnt/data
+      # Solo para desarrollo local: sin login. En producción habría que activar la autenticación.
+      PHOENIX_ENABLE_AUTH: "false"
+    volumes:
+      - phoenix-data:/mnt/data
+
+  app:
+    build: .
+    env_file: .env
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      PHOENIX_COLLECTOR_ENDPOINT: http://phoenix:6006/v1/traces
+    ports:
+      - "8000:8000"
+    depends_on:
+      redis:
+        condition: service_healthy
+      phoenix:
+        condition: service_started
+    volumes:
+      # El modelo de embeddings (unos 640 MB) se descarga la primera vez y queda en este volumen.
+      - model-cache:/models
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request as u; u.urlopen('http://localhost:8000/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 60
+      start_period: 30s
+
+volumes:
+  redis-data:
+  phoenix-data:
+  model-cache:
