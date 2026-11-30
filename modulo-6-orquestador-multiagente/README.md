@@ -14,6 +14,21 @@ supervisor -> sintetizador   (redacta la comparación y la recomendación)
 supervisor -> FINISH         (el informe cumple la rúbrica)
 ```
 
+## Dónde está cada requisito de la consigna
+
+| Requisito | Dónde está |
+|---|---|
+| Estado compartido estructurado | [`state.py`](state.py): `OrchestratorState` hereda de `MessagesState`. El campo `contribuciones` guarda, por cada aporte, qué agente lo hizo, con qué instrucción, qué respondió y los datos crudos de sus herramientas |
+| Agente de búsqueda / investigación, con herramientas | [`agents/research_agent.py`](agents/research_agent.py): `listar_productos`, `buscar_ficha_producto` y `buscar_resenas`, sobre la base de [`data/productos.json`](data/productos.json) |
+| Agente de análisis / cómputo | [`agents/analyst_agent.py`](agents/analyst_agent.py): `validar_resenas`, `analizar_sentimiento` y `calcular_estadisticas` |
+| Síntesis final | [`agents/synthesis_agent.py`](agents/synthesis_agent.py) |
+| Supervisor que decide a quién derivar o cuándo finalizar | [`agents/supervisor.py`](agents/supervisor.py): decisión estructurada con `Literal`, rúbrica de validación en el prompt y `route_from_supervisor` |
+| Grafo con aristas condicionales | [`graph.py`](graph.py): `add_conditional_edges("supervisor", ...)` hacia cada agente o `END` |
+| Condición de parada / límite de pasos | [`agents/supervisor.py`](agents/supervisor.py): `Limits` y `apply_guards` (máximo de decisiones, máximo de intentos por agente y cierre obligatorio con el informe), más `recursion_limit` en [`runner.py`](runner.py) |
+| Diagrama Mermaid del flujo del grafo | Sección [Diagrama del grafo](#diagrama-del-grafo) de este README (también en [`docs/grafo.mmd`](docs/grafo.mmd)) |
+| Notebook de demo con la delegación hasta la síntesis | [`demo.ipynb`](demo.ipynb), ejecutado con el modelo real |
+| Tests | [`tests/`](tests/): 34 tests, sin API keys |
+
 ## Demo
 
 - [`demo.ipynb`](demo.ipynb): notebook ejecutado con el modelo real, con el flujo de delegación paso a paso (se ve en GitHub sin instalar nada).
